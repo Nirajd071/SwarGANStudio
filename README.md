@@ -180,8 +180,6 @@ SwarGANStudio/
 ├── screenshot.png                   # Streamlit Audio Processing UI screenshot (1280x720)
 ├── pyproject.toml                   # Python >=3.11 dependencies & uv pytorch-cpu index sources
 ├── uv.lock                          # Locked dependency graph
-├── replit.md                        # System architecture & dependency notes
-├── .replit                          # Replit run/deployment config (Streamlit on port 5000)
 ├── .streamlit/
 │   └── config.toml                  # Headless server (:5000) & coral/light theme
 ├── models/
