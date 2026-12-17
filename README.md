@@ -5,6 +5,7 @@
 **Interactive Streamlit studio for non-parallel singing-voice style transfer, AI stem separation, acoustic feature analysis, and AutoVC model training.**
 
 <p>
+  <a href="https://nirajd071.github.io/projects/swargan-studio/"><img src="https://img.shields.io/badge/Portfolio-Case%20Study-10B981?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio Case Study" /></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+" /></a>
   <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-AutoVC-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch AutoVC" /></a>
   <a href="https://streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-Studio%20UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" /></a>
